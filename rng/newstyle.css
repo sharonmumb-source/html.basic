@@ -1,0 +1,33 @@
+h1{
+    animation: slidein 3s infinite;
+
+}
+p{
+    animation-name: myanimation;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    #mydiv{
+        width: 200px;
+        background-color: hotpink;
+        height: 200px;
+        animation: spin 2s infinite;
+
+    }
+}
+@keyframes slidein{
+    0%{ transform: translateX(0);color: blue}
+    100%{ transform: translateX(600px);color: red}
+}
+
+@keyframes myanimation {
+    0%{ color: red}
+    25%{ color: green}
+    50%{ color: purple}
+    100%{ color: blue}
+}
+@keyframes spin {
+    0%{ transform:rotate(0deg);}
+    50%{transform: rotate(150deg);background-color: red}
+    100%{transform: rotate(360deg);}
+
+}
